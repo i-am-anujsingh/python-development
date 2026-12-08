@@ -3,6 +3,11 @@
 A lightweight SQLite database management application built using Python and Tkinter. It provides a graphical interface inspired by SQL Server Management Studio (SSMS), allowing users to create databases, manage tables, perform CRUD operations, and execute SQL queries.
 
 This project is part of the `python-development` repository and demonstrates practical Python GUI development, database connectivity, and SQL operations.
+## User Interfaces
+
+![CLICK INTERFACE](assests/dbManagerGuiInterface.png)
+
+![SQL QUERY INTERFACE](assests/dbManagerQueryInterface.png)
 
 ## Features
 
